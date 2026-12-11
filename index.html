@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Món Quà Kính Tặng Thím Sương — Hồng Sương Đặng</title>
+  <meta name="description" content="Món quà gửi tặng Thím Sương - Chúc Thím luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225" />
+
+  <!-- Google Fonts hỗ trợ đầy đủ dấu tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Âm nhạc nền: Tay Trái Chỉ Trăng -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/tay-trai-chi-trang.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Thiệp Mở Đầu (Welcome Overlay) -->
+  <div id="welcomeOverlay" class="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <div class="welcome-card">
+      <div class="golden-corner tl"></div>
+      <div class="golden-corner tr"></div>
+      <div class="golden-corner bl"></div>
+      <div class="golden-corner br"></div>
+
+      <p class="eyebrow-label">ẤN PHẨM QUÀ TẶNG KÍNH YÊU · 6 TRANG LỘC</p>
+      <div class="welcome-avatar-ring">
+        <img src="assets/images/avatar.jpg" alt="Chân dung Thím Sương — Hongsuong Dang" class="welcome-avatar" />
+      </div>
+      <h1 id="welcomeTitle" class="welcome-title">Kính Tặng Thím Sương</h1>
+      <p class="welcome-subtitle">Hongsuong Dang · Tình Thân Gia Đình Ấm Áp</p>
+      <div class="golden-divider" aria-hidden="true"><span>✦</span></div>
+      <p class="welcome-note">
+        Gói trọn lòng kính quý cùng giai điệu <em>“Tay Trái Chỉ Trăng”</em>,<br />
+        kính chúc Thím luôn tươi khoẻ, bình an và ngập tràn hạnh phúc.
+      </p>
+      <button id="openGiftBtn" class="btn-gold-cta" type="button">
+        <span>Chạm Để Mở Món Quà</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Thanh điều khiển nổi (Nhạc nền & Cỡ chữ) -->
+  <header class="top-utility-bar" aria-label="Thanh công cụ trợ năng và âm nhạc">
+    <div class="brand-mark">
+      <span class="brand-dot" aria-hidden="true">✦</span>
+      <span class="brand-text">Thím Sương · Lộc Bình An</span>
+    </div>
+    <div class="utility-controls">
+      <div class="font-controls" role="group" aria-label="Điều chỉnh cỡ chữ">
+        <button id="fontDecBtn" class="util-btn" type="button" title="Thu nhỏ chữ" aria-label="Thu nhỏ cỡ chữ">A-</button>
+        <button id="fontIncBtn" class="util-btn" type="button" title="Phóng to chữ" aria-label="Tăng cỡ chữ">A+</button>
+      </div>
+      <button id="musicToggleBtn" class="util-btn music-btn" type="button" aria-pressed="false" title="Bật / Tắt nhạc nền Tay Trái Chỉ Trăng">
+        <span class="music-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span id="musicStatusText">Nhạc: Tắt</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Không gian trình diễn 6 Trang Lộc (4D Book Stage) -->
+  <main id="stage" class="book-stage" aria-live="polite">
+
+    <!-- TRANG LỘC 1: CHÀO ĐÓN & CHÂN DUNG KÍNH QUÝ (Cân bằng đối xứng) -->
+    <section class="loc-page is-active" data-page="1" aria-label="Trang Lộc 1: Chào đón và Chân dung kính quý">
+      <div class="editorial-grid">
+        <div class="col-12 symmetric-hero">
+          <p class="eyebrow-label">TRANG LỘC 01 · KHỞI NGUỒN ÁNH TRĂNG</p>
+          <h1 class="display-title">Thím Sương</h1>
+          <p class="subtitle-role">Hongsuong Dang · Duyên Dáng, Đảm Đang &amp; Giàu Tình Thương</p>
+
+          <div class="hero-frame-pair">
+            <figure class="cover-frame golden-card">
+              <img src="assets/images/cover.jpg" alt="Khung cảnh ánh trăng hồ sen thanh nhã kính tặng Thím Sương" class="rule-of-thirds-img" />
+              <span class="frame-corner tl"></span>
+              <span class="frame-corner br"></span>
+            </figure>
+            <div class="avatar-medallion">
+              <img src="assets/images/avatar.jpg" alt="Ảnh đại diện Thím Sương — Hongsuong Dang" class="rule-of-thirds-img" />
+            </div>
+          </div>
+
+          <blockquote class="pull-quote centered-quote">
+            “Gia đình là nơi ánh đèn luôn ấm áp nhất, nơi mỗi nụ cười của người thân đều trở thành niềm vui trọn vẹn.”
+          </blockquote>
+
+          <p class="lead-paragraph centered-lead">
+            Trân trọng kính mời <strong>Thím Sương</strong> mở từng trang quà tặng nhỏ được kiến tạo riêng với tất cả tấm lòng kính yêu — gửi gắm lời chúc sức khỏe, bình an và những phút giây thư thái nhất.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 2: DẤU ẤN & HÀNH TRÌNH CUỘC SỐNG (Bất đối xứng: Chữ trái 61.8% - Ảnh phải 38.2%) -->
+    <section class="loc-page" data-page="2" aria-label="Trang Lộc 2: Dấu ấn và Hành trình cuộc sống">
+      <div class="editorial-grid asymmetric-layout">
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 02 · NẾP SỐNG ĐÁNG TRÂN QUÝ</p>
+          <h2 class="page-title">Sự Tần Tảo, Nhân Hậu &amp; Ấm Áp Tình Thân</h2>
+          <blockquote class="pull-quote">
+            “Sự dịu dàng và chu toàn của Thím luôn là điểm tựa êm đềm, gắn kết mọi thành viên trong đại gia đình.”
+          </blockquote>
+          <p class="body-copy">
+            Trong lòng con cháu và người thân, <strong>Thím Sương (Hồng Sương Đặng)</strong> luôn hiện lên với hình ảnh hiền hậu, ân cần và hết lòng vun vén cho tổ ấm.
+          </p>
+          <p class="body-copy">
+            Chính sự chân thành, nếp sống giản dị mà tinh tế của Thím đã lan tỏa hơi ấm bình yên, để mỗi dịp sum vầy đều đong đầy tiếng cười và những kỷ niệm khó quên.
+          </p>
+          <div class="info-pills">
+            <span class="pill-item">Ấm Áp Tình Thân</span>
+            <span class="pill-item">Nhân Hậu &amp; Chu Toàn</span>
+            <span class="pill-item">An Nhiên Mỗi Ngày</span>
+          </div>
+        </div>
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-01.jpg" alt="Hoa sen trắng thanh khiết bên nắng mai" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Thanh khiết, dịu dàng và ngập tràn năng lượng lành</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 3: ĐAM MÊ & NIỀM VUI THƯỜNG NHẬT (Bất đối xứng đảo chiều: Ảnh trái - Chữ phải) -->
+    <section class="loc-page" data-page="3" aria-label="Trang Lộc 3: Đam mê và Niềm vui thường nhật">
+      <div class="editorial-grid asymmetric-layout reverse-desktop">
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-02.jpg" alt="Ấm trà gốm sứ thanh nhã dưới ánh trăng" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Thư thái bên chén trà ấm và giai điệu an lành</figcaption>
+          </figure>
+        </div>
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 03 · AN NHIÊN THƯỜNG NHẬT</p>
+          <h2 class="page-title">Những Niềm Vui Bình Dị Nuôi Dưỡng Tâm An</h2>
+          <blockquote class="pull-quote">
+            “Hạnh phúc đôi khi chỉ giản đơn là một buổi sáng nắng đẹp, chén trà thơm và lòng người thư thái, bình an.”
+          </blockquote>
+          <p class="body-copy">
+            Mỗi ngày trôi qua, niềm vui của <strong>Thím Sương</strong> gắn liền với sự bình dị: chăm chút góc nhỏ gia đình, lắng nghe những bản nhạc dịu êm và dõi theo niềm vui của con cháu trưởng thành.
+          </p>
+          <p class="body-copy">
+            Giữ cho tinh thần luôn tươi khoẻ, lạc quan và nhẹ nhàng trước mọi nhịp sống chính là bí quyết giúp Thím luôn rạng rỡ và tràn đầy sức sống.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 4: NHỮNG KHOẢNH KHẮC ĐÁNG NHỚ (Phòng trưng bày 6 hình ảnh nghệ thuật + Lightbox) -->
+    <section class="loc-page" data-page="4" aria-label="Trang Lộc 4: Những khoảnh khắc đáng nhớ">
+      <div class="editorial-grid">
+        <div class="col-12 gallery-header">
+          <p class="eyebrow-label">TRANG LỘC 04 · PHÒNG TRƯNG BÀY AN KHANG</p>
+          <h2 class="page-title">Những Khung Hình Thanh Nhã &amp; Bình Yên</h2>
+          <p class="body-copy gallery-intro">
+            Tuyển chọn 6 bức họa nghệ thuật mang sắc thái an nhiên, sum vầy kính tặng Thím Sương. Chạm vào từng khung hình để chiêm ngưỡng kích thước lớn.
+          </p>
+        </div>
+        <div class="col-12">
+          <div class="gallery-grid" id="galleryGrid">
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-01.jpg" data-caption="Hoa sen trắng thanh khiết bên nắng mai ấm áp">
+              <img src="assets/images/moment-01.jpg" alt="Khung hình nghệ thuật 1 kính tặng Thím Sương" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-02.jpg" data-caption="Chén trà gốm sứ thanh nhã dưới ánh trăng dịu">
+              <img src="assets/images/moment-02.jpg" alt="Khung hình nghệ thuật 2 kính tặng Thím Sương" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-03.jpg" data-caption="Khu vườn yên bình với sắc hoa cúc tươi thắm">
+              <img src="assets/images/moment-03.jpg" alt="Khung hình nghệ thuật 3 kính tặng Thím Sương" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-04.jpg" data-caption="Ánh trăng tròn dịu dàng trên mặt nước tĩnh lặng">
+              <img src="assets/images/moment-04.jpg" alt="Khung hình nghệ thuật 4 kính tặng Thím Sương" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-05.jpg" data-caption="Sắc hoa mẫu đơn và hoa lan trang nhã, ấm cúng">
+              <img src="assets/images/moment-05.jpg" alt="Khung hình nghệ thuật 5 kính tặng Thím Sương" />
+            </button>
+            <button class="gallery-tile" type="button" data-src="assets/images/moment-06.jpg" data-caption="Ánh đèn lồng ấm áp bên hiên nhà sum vầy">
+              <img src="assets/images/moment-06.jpg" alt="Khung hình nghệ thuật 6 kính tặng Thím Sương" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 5: LỜI CHÚC TRI ÂN KÍNH GỬI THÍM SƯƠNG (Bất đối xứng: Lời chúc trái - Ảnh phải) -->
+    <section class="loc-page" data-page="5" aria-label="Trang Lộc 5: Lời chúc tri ân kính gửi Thím Sương">
+      <div class="editorial-grid asymmetric-layout">
+        <div class="col-text golden-major">
+          <p class="eyebrow-label">TRANG LỘC 05 · LỜI CHÚC TRI ÂN</p>
+          <h2 class="page-title">Kính Chúc Thím Luôn Tươi Khoẻ &amp; Bình An</h2>
+          <div class="poem-box">
+            <p>Trăng sáng dịu êm soi hiên vắng,</p>
+            <p>Gió lành đưa hương ngát sân nhà.</p>
+            <p>Kính chúc Thím Sương luôn tươi khoẻ,</p>
+            <p>Bình an, hạnh phúc mãi chan hòa.</p>
+          </div>
+          <p class="body-copy">
+            Kính chúc <strong>Thím Sương</strong> luôn dồi dào sức khỏe, tinh thần thư thái, ăn ngon ngủ yên và ngập tràn niềm vui sum vầy bên gia đình thân yêu. Mong mọi ngày mới của Thím đều thật nhẹ nhàng, ấm áp và rạng rỡ nụ cười.
+          </p>
+          <p class="signature-line">— Kính tặng từ <strong>Ngân Đỗ</strong> —</p>
+        </div>
+        <div class="col-media golden-minor">
+          <figure class="portrait-card">
+            <img src="assets/images/moment-05.jpg" alt="Bó hoa thanh nhã kính chúc Thím Sương bình an" class="rule-of-thirds-img" />
+            <figcaption class="card-caption">Tươi khoẻ, bình an và ấm áp tình thân</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANG LỘC 6: KẾT NỐI FACEBOOK & LỜI HẸN SUM VẦY (Cân bằng đối xứng) -->
+    <section class="loc-page" data-page="6" aria-label="Trang Lộc 6: Kết nối Facebook và Lời hẹn sum vầy">
+      <div class="editorial-grid">
+        <div class="col-12 symmetric-closing">
+          <p class="eyebrow-label">TRANG LỘC 06 · KẾT NỐI &amp; SUM VẦY</p>
+          <h2 class="page-title">Giữ Nhịp Kết Nối Yêu Thương</h2>
+
+          <div class="closing-avatar-wrap">
+            <img src="assets/images/avatar.jpg" alt="Thím Sương — Hongsuong Dang" class="closing-avatar rule-of-thirds-img" />
+          </div>
+
+          <p class="lead-paragraph centered-lead">
+            Mỗi trang lộc khép lại là một lời chúc sức khỏe và bình an kính gửi tới Thím. Hẹn những dịp gia đình sum vầy thật vui và ấm áp bên nhau!
+          </p>
+
+          <div class="cta-group">
+            <a href="https://www.facebook.com/profile.php?id=61593832980369" target="_blank" rel="noopener noreferrer" class="btn-gold-cta">
+              <span>Kết nối Facebook Chính Chủ</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                <polyline points="15 3 21 3 21 9" />
+                <line x1="10" y1="14" x2="21" y2="3" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="gift-message-frame">
+            <p class="gift-message-exact">Món quà gửi tặng Thím Sương - Chúc Thím luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225</p>
+            <div class="quick-actions">
+              <a href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer" class="btn-outline-emerald">
+                Nhắn Zalo Ngân Đỗ
+              </a>
+              <button type="button" class="btn-outline-emerald copy-phone-btn" data-phone="0902.65.2225">
+                Sao chép SĐT 0902.65.2225
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Thanh điều hướng 6 Trang Lộc -->
+  <nav class="loc-navigation" aria-label="Điều hướng 6 Trang Lộc">
+    <button id="prevPageBtn" class="nav-arrow-btn" type="button" aria-label="Trang trước">
+      ← Trước
+    </button>
+
+    <div class="page-dots" role="tablist" aria-label="Chọn Trang Lộc">
+      <button class="page-dot is-active" type="button" role="tab" aria-selected="true" data-target="1">01</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="2">02</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="3">03</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="4">04</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="5">05</button>
+      <button class="page-dot" type="button" role="tab" aria-selected="false" data-target="6">06</button>
+    </div>
+
+    <button id="nextPageBtn" class="nav-arrow-btn" type="button" aria-label="Trang tiếp theo">
+      Tiếp →
+    </button>
+  </nav>
+
+  <!-- Chân trang chính thức toàn website -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-dedication">Món quà gửi tặng Thím Sương - Chúc Thím luôn tươi khoẻ và bình an _ Ngân Đỗ _ 0902.65.2225</p>
+      <div class="footer-actions">
+        <a href="https://zalo.me/0902652225" target="_blank" rel="noopener noreferrer" class="footer-link">Mở Zalo: 0902.65.2225</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="footer-link copy-phone-btn" data-phone="0902.65.2225">Sao chép số điện thoại</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox xem ảnh lớn -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" hidden>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Đóng ảnh">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="assets/images/cover.jpg" alt="Xem ảnh phóng to" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Thông báo sao chép -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
